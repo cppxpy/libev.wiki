@@ -1,6 +1,6 @@
 # Documentation
 
-- [libev - a high performance full-featured event loop written in C](../ev(3))
+- [libev - a high performance full-featured event loop written in C](./ev(3))
 
 # Related Content
 

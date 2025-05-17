@@ -22,3 +22,14 @@ To Do: Documentation
 ## Building as a vendored library
 
 To Do: Documentation
+
+# Developer Docs
+
+This repository was created locally from [libev CVS](https://software.schmorp.de/pkg/libev.html) with [git-cvsimport(1)](https://git-scm.com/docs/git-cvsimport) 
+
+```sh
+git cvsimport -d :pserver:anonymous@cvs.schmorp.de/schmorpforge -r schmorp-cvs -o main libev
+```
+This source code is published in this repository, under the [`main` branch](https://github.com/cppxpy/libev/tree/main).
+
+Subsequently, a [`cmake` branch](https://github.com/cppxpy/libev/tree/main) was created, for publishing an unofficial CMake port of libev.m4. This is now the default branch for this repository.

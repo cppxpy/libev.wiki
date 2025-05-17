@@ -1,3 +1,7 @@
+# Software
+
+- **[libev homepage](https://software.schmorp.de/pkg/libev.html)**
+
 # Documentation
 
 - [libev - a high performance full-featured event loop written in C](./ev(3))
@@ -10,3 +14,11 @@
     - Context: Provides inotify on FreeBSD hosts
 - [What is gevent?](https://www.gevent.org/)
     - Context: libev in applications (Python)
+
+# Building with cmake
+
+To Do: Documentation
+
+## Building as a vendored library
+
+To Do: Documentation

@@ -32,4 +32,4 @@ git cvsimport -d :pserver:anonymous@cvs.schmorp.de/schmorpforge -r schmorp-cvs -
 ```
 This source code is published in this repository, under the [`main` branch](https://github.com/cppxpy/libev/tree/main).
 
-Subsequently, a [`cmake` branch](https://github.com/cppxpy/libev/tree/main) was created, for publishing an unofficial CMake port of libev.m4. This is now the default branch for this repository.
+Subsequently, a [`cmake` branch](https://github.com/cppxpy/libev/tree/cmake) was created, for publishing an unofficial CMake port of libev.m4. This is now the default branch for this repository.
